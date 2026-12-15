@@ -1,2 +1,15 @@
 # DevPortfolio
-mon premier portfolio avec GitHub
+
+Bienvenue sur mon portfolio !
+
+## À propos
+Je suis développeur web.
+
+## Compétences
+- HTML
+- CSS
+- JavaScript
+
+## Technologies
+- Git
+- GitHub
